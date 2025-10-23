@@ -20,6 +20,7 @@ public class Pruebas {
 		principio.getNext().getValue();
 		
 		//"->"
+		
 		System.out.print("Los nodos son: ");
 		while(principio!=null) {
 			System.out.print(principio.getValue());
@@ -27,7 +28,7 @@ public class Pruebas {
 				System.out.print(" -> ");
 				principio=principio.getNext();
 			}else break;
-		}
+		}System.out.println("Conseguido. Ahora a seguir");
 		//System.out.println("Los nodos son: " + cuarto.toString() );
 	}
 }
